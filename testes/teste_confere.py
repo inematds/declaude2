@@ -37,7 +37,7 @@ class Rastros(Base):
 class Sift(Base):
     def test_conta_sem_mostrar_titulo(self):
         (self.d / "Cache/Cache_Data/f_01").write_bytes(b"\x00https://s-cdn.anthropic.com/images/x.gif?t=MINHA+DIVIDA\x00")
-        k, s = self.roda(); self.assertEqual(k, 0); self.assertIn("1 arquivo", s); self.assertNotIn("DIVIDA", s)
+        k, s = self.roda(); self.assertEqual(k, 0); self.assertIn("1 arquivo", s); self.assertIn("não confirma", s); self.assertNotIn("DIVIDA", s)
         self.assertNotIn("DIVIDA", self.roda("--json")[1])
     def test_sem_cache(self):
         import shutil; shutil.rmtree(self.d / "Cache"); self.assertEqual(self.roda()[0], 2)
@@ -48,6 +48,8 @@ class Geral(Base):
         s = io.StringIO()
         with contextlib.redirect_stdout(s): k = c.principal(["--pasta", str(self.d / "nao-existe")])
         self.assertEqual(k, 2); self.assertIn("Não achei", s.getvalue())
+        self.assertIn("NÃO DEU PARA CONFERIR", s.getvalue())
+        self.assertTrue(c.T["sem_app"]["en"].startswith("COULD NOT CHECK")); self.assertTrue(c.T["sem_app"]["es"].startswith("NO SE PUDO COMPROBAR"))
     def test_nao_muda_nada(self):
         (self.d / "umber-finch.json").write_text("{}"); f = lambda: sorted((str(p), p.stat().st_mtime_ns) for p in self.d.rglob("*")); a = f(); self.roda(); self.assertEqual(a, f())
     def test_idiomas_completos(self):
