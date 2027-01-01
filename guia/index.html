@@ -486,6 +486,7 @@ body{--cor:var(--amb-t);--corf:var(--fill)}
 /* desenho pronto: .ops[data-grupo] com botões data-ver, e um [data-caso] para cada combinação */
 .lab [data-grupo]+[data-grupo]{margin-top:10px}.lab [data-caso]{margin-top:18px}.lab [data-caso] p{margin:8px 0 0;max-width:42em}
 #custos .cu-g{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px;margin-top:24px}#custos .cu-c{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px;min-width:0}#custos .cu-c h3{margin:0 0 8px;font-size:1.05rem}#custos .cu-c p{margin:0;color:var(--mut)}#custos .cu-t{margin-top:24px;border:1px solid var(--line);border-radius:14px;overflow:hidden}#custos table{width:100%;min-width:0;border-collapse:collapse;margin:0}#custos th,#custos td{text-align:left;vertical-align:top;padding:12px 14px;border:0;border-bottom:1px solid var(--line);overflow-wrap:anywhere}#custos tr:last-child td{border-bottom:0}#custos td:nth-child(n+3){color:var(--mut)}@media(max-width:640px){#custos tr:first-child{display:none}#custos tr{display:block;padding:12px 14px;border-bottom:1px solid var(--line)}#custos tr:last-child{border-bottom:0}#custos td{display:block;padding:2px 0;border:0}#custos td:first-child{font-weight:700}#custos td:nth-child(n+3)::before{content:attr(data-l) ': ';font-weight:600}}
+@media(max-width:640px){#como-inema .tabela-wrap::before{display:none}#como-inema .tabela-wrap{background:none}}
 .linha{list-style:none;margin:26px 0 0;padding:0 0 0 22px;border-left:2px solid var(--fill);display:grid;gap:20px;scroll-margin-top:20px}
 .linha li{position:relative}.linha li::before{content:"";position:absolute;left:-29px;top:7px;width:12px;height:12px;border-radius:50%;background:var(--fill)}
 .linha b{font:800 1.1rem/1.3 Sora,sans-serif;color:var(--amb-t)}.linha p{margin:4px 0 0}
@@ -797,6 +798,35 @@ img[src*="banner"]{aspect-ratio:16/9}img[src*="quem-"],img[src*="questao-"],img[
 <tr><th>Na API</th><td data-c="Umber Finch">Fora</td><td data-c="Sift">Pedidos e respostas ficaram fora. Bedrock, Vertex e Foundry, que são o Claude em outras nuvens, também</td></tr>
 <tr><th>Situação</th><td data-c="Umber Finch">Desligado. O código foi retirado na versão 20.3155.2 do canal estável, e os dados estão sendo apagados, salvo o que a lei obriga a guardar</td><td data-c="Sift">A Anthropic diz que está corrigindo e que a Sift vai apagar os dados. Recarregue as abas e reinicie o aplicativo</td></tr>
 </tbody></table></div></div>
+</div></section>
+
+<section id="como-inema"><div class="wrap">
+<p class="kicker">Como o INEMA faz</p>
+<h2>Independência do AL3 ao AL5</h2>
+<p class="sub">AL é o nível de autonomia: quanto de uma tarefa a IA conduz. O degrau é da tarefa, não da pessoa. A <a href="https://www.inema.club/ia/niveis-de-autonomia-da-ia" target="_blank" rel="noopener">escada completa</a> está no INEMA.CLUB.</p>
+<div class="duas">
+<div class="bloco"><h3>A IA é uma peça</h3><p>As regras, as receitas e os projetos ficam em arquivos que o Claude e o Codex leem. De 20/11 a 20/12/2026, foram 3.999 etapas de trabalho no Codex e 1.225 no Claude, pelas assinaturas. Outras 655 passaram por API autorizada.</p></div>
+<div class="bloco"><h3>O exb escolhe, e um vigia avisa</h3><p>No exb (EngineBridge), ferramenta aberta do INEMA, um arquivo diz qual IA faz cada etapa. A cada cinco minutos, um vigia olha quanto já foi usado de cada assinatura. Aos 90%, ele avisa, e avisou de verdade em 28/12. Aos 98%, está programado para passar os trabalhos novos para a reserva, que é outra conta ou outra IA. Até 01/01/2027, nenhuma troca automática tinha sido registrada.</p></div>
+</div>
+<div class="tabela-wrap" style="margin-top:26px"><table class="tabela empilha"><thead><tr><th>Degrau</th><th>Quem faz o quê</th><th>Peças abertas para montar o seu</th></tr></thead><tbody>
+<tr><th>AL3</th><td data-c="Quem faz o quê">Você e a IA constroem juntos</td><td data-c="Peças"><a href="https://inematds.github.io/agente-por-pecas-kit/guia/" target="_blank" rel="noopener">Agente por peças</a>, <a href="https://inematds.github.io/fluxo-salvo/guia/" target="_blank" rel="noopener">Fluxo salvo</a> e <a href="https://inematds.github.io/exb-kit/guia/" target="_blank" rel="noopener">exb-kit</a></td></tr>
+<tr><th>AL4</th><td data-c="Quem faz o quê">A IA faz, e você revisa antes de sair</td><td data-c="Peças"><a href="https://inematds.github.io/inemaccbot/guia/" target="_blank" rel="noopener">inemaccbot</a> e <a href="https://inematds.github.io/portao-5-perguntas/guia/" target="_blank" rel="noopener">Portão das 5 perguntas</a></td></tr>
+<tr><th>AL5</th><td data-c="Quem faz o quê">Roda sozinha, na hora marcada, e chama você na exceção</td><td data-c="Peças"><a href="https://inematds.github.io/execucao-longa/guia/" target="_blank" rel="noopener">Execução longa</a>, <a href="https://inematds.github.io/espera-sem-voce/guia/" target="_blank" rel="noopener">Espera sem você</a> e <a href="https://inematds.github.io/enginebridge/guia/" target="_blank" rel="noopener">EngineBridge</a></td></tr>
+</tbody></table></div>
+<p class="sub">Tarefa com dinheiro, contrato, saúde ou dado de cliente para no AL4: uma pessoa confere antes.</p>
+<div class="duas">
+<div class="bloco"><h3>O que ainda falta</h3><ul class="lista">
+<li><div><strong>Poucas etapas rodaram nas duas IAs.</strong><span>Foram 7 das 41 registradas naqueles 30 dias.</span></div></li>
+<li><div><strong>O resultado ainda muda com a IA.</strong><span>Trocou, teste e revise de novo.</span></div></li>
+<li><div><strong>O exb não está ligado a tudo.</strong><span>Uma parte dos sistemas do INEMA ainda não passa por ele.</span></div></li>
+</ul></div>
+<div class="bloco"><h3>Onde encontrar</h3><ul class="lista sim">
+<li><div><strong><a href="https://inema.club" target="_blank" rel="noopener">INEMA.CLUB</a>, aberto e grátis.</strong><span>Cursos, projetos e novidades. É a base para começar.</span></div></li>
+<li><div><strong><a href="https://inema.pro" target="_blank" rel="noopener">INEMA.PRO</a>, a assinatura.</strong><span>O acervo completo, com busca, trilhas guiadas, curadoria e suporte.</span></div></li>
+<li><div><strong><a href="https://inematds.github.io/exb-pub/guia/" target="_blank" rel="noopener">O mapa da estrutura</a>.</strong><span>Mostra as camadas e a ordem para montar a sua, em oito passos.</span></div></li>
+</ul></div>
+</div>
+<p class="analogia"><b>Como no dia a dia:</b> num restaurante, o cozinheiro pode sair. O cardápio e as receitas ficam na casa, e outro cozinha.</p>
 </div></section>
 
 <section id="importantes"><div class="wrap">

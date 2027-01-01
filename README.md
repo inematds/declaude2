@@ -35,6 +35,24 @@ Este kit serve para você descobrir se o teste de dezembro deixou rastro no seu 
 
 Não há playbook aqui. Para construir um sistema que troca de IA quando uma para, siga o [playbook do Declaude](https://github.com/inematds/declaude/blob/main/PLAYBOOK.md).
 
+## Como o INEMA faz: independência do AL3 ao AL5
+
+AL é o [nível de autonomia](https://www.inema.club/ia/niveis-de-autonomia-da-ia): quanto de uma tarefa a IA conduz. Aqui, a IA é uma peça: as regras, as receitas e os projetos ficam em arquivos que o Claude e o Codex leem.
+
+No **exb** ([EngineBridge](https://github.com/inematds/enginebridge)), ferramenta aberta do INEMA, um arquivo diz qual IA faz cada etapa. Um vigia olha o uso de cada assinatura a cada cinco minutos. Aos 90%, ele avisa, e avisou em 28/12/2026. Aos 98%, está programado para passar os trabalhos novos para a reserva, que é outra conta ou outra IA. Até 01/01/2027, nenhuma troca automática tinha sido registrada.
+
+| Degrau | Quem faz o quê | Peças abertas |
+|---|---|---|
+| AL3 | Você e a IA constroem juntos | [Agente por peças](https://inematds.github.io/agente-por-pecas-kit/guia/), [Fluxo salvo](https://inematds.github.io/fluxo-salvo/guia/), [exb-kit](https://inematds.github.io/exb-kit/guia/) |
+| AL4 | A IA faz, e você revisa antes de sair | [inemaccbot](https://inematds.github.io/inemaccbot/guia/), [Portão das 5 perguntas](https://inematds.github.io/portao-5-perguntas/guia/) |
+| AL5 | Roda sozinha, na hora marcada, e chama você na exceção | [Execução longa](https://inematds.github.io/execucao-longa/guia/), [Espera sem você](https://inematds.github.io/espera-sem-voce/guia/), [EngineBridge](https://inematds.github.io/enginebridge/guia/) |
+
+Tarefa com dinheiro, contrato, saúde ou dado de cliente para no AL4: uma pessoa confere antes.
+
+**O que ainda falta:** 7 das 41 etapas registradas de 20/11 a 20/12/2026 rodaram nas duas IAs, o resultado ainda muda quando a IA muda (trocou, teste de novo) e o exb ainda não está ligado a todos os sistemas.
+
+**Onde encontrar:** [INEMA.CLUB](https://inema.club), aberto e grátis, é a base. [INEMA.PRO](https://inema.pro) é a assinatura, com acervo completo e trilhas. O mapa da estrutura está no [guia do exb-pub](https://inematds.github.io/exb-pub/guia/).
+
 ---
 
 ## Instalação técnica

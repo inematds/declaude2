@@ -35,6 +35,24 @@ This kit helps you find out whether the December test left a trace on your compu
 
 There is no playbook here. To build a system that switches to another AI when one stops, follow the [Declaude playbook](https://github.com/inematds/declaude/blob/main/PLAYBOOK.en.md).
 
+## How INEMA does it: independence from AL3 to AL5
+
+AL is the [autonomy level](https://www.inema.club/ia/niveis-de-autonomia-da-ia): how much of a task the AI drives. Here, the AI is one part: the rules, the recipes, and the projects live in files that Claude and Codex read.
+
+In **exb** ([EngineBridge](https://github.com/inematds/enginebridge)), an open tool from INEMA, a file says which AI does each step. A watcher checks the usage of each subscription every five minutes. At 90%, it sends a warning, and it did so on December 28, 2026. At 98%, it is programmed to move new jobs to the backup, which is another account or another AI. As of January 1, 2027, no automatic switch had been recorded.
+
+| Level | Who does what | Open parts |
+|---|---|---|
+| AL3 | You and the AI build together | [Agente por peças (Agent from parts)](https://inematds.github.io/agente-por-pecas-kit/guia/en/), [Fluxo salvo (Saved workflow)](https://inematds.github.io/fluxo-salvo/guia/en/), [exb-kit](https://inematds.github.io/exb-kit/guia/en/) |
+| AL4 | The AI does it, and you review before it goes out | [inemaccbot](https://inematds.github.io/inemaccbot/guia/en/), [Portão das 5 perguntas (5-question gate)](https://inematds.github.io/portao-5-perguntas/guia/en/) |
+| AL5 | It runs on its own, at the scheduled time, and calls you on exceptions | [Execução longa (Long-running execution)](https://inematds.github.io/execucao-longa/guia/en/), [Espera sem você (Waiting without you)](https://inematds.github.io/espera-sem-voce/guia/en/), [EngineBridge](https://inematds.github.io/enginebridge/guia/en/) |
+
+Tasks involving money, contracts, health, or customer data stop at AL4: a person checks them first.
+
+**What is still missing:** 7 of the 41 steps recorded from November 20 to December 20, 2026 ran on both AIs, the result still changes when the AI changes (if you switch, test again), and exb is not yet connected to all systems.
+
+**Where to find it:** [INEMA.CLUB](https://inema.club), open and free, is the foundation. [INEMA.PRO](https://inema.pro) is the subscription, with the complete library and learning tracks. The map of the structure is in the [exb-pub guide](https://inematds.github.io/exb-pub/guia/en/).
+
 ---
 
 ## Technical installation

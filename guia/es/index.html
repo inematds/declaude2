@@ -485,7 +485,8 @@ body{--cor:var(--amb-t);--corf:var(--fill)}
 .sub+.parte .p-topo{margin-top:34px}
 /* desenho pronto: .ops[data-grupo] com botões data-ver, e um [data-caso] para cada combinação */
 .lab [data-grupo]+[data-grupo]{margin-top:10px}.lab [data-caso]{margin-top:18px}.lab [data-caso] p{margin:8px 0 0;max-width:42em}
-#custos .cu-g{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px;margin-top:24px}#custos .cu-c{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px;min-width:0}#custos .cu-c h3{margin:0 0 8px;font-size:1.05rem}#custos .cu-c p{margin:0;color:var(--mut)}#custos .cu-t{margin-top:24px;border:1px solid var(--line);border-radius:14px;overflow:hidden}#custos table{width:100%;min-width:0;border-collapse:collapse;margin:0}#custos th,#custos td{text-align:left;vertical-align:top;padding:12px 14px;border:0;border-bottom:1px solid var(--line);overflow-wrap:anywhere}#custos tr:last-child td{border-bottom:0}#custos td:nth-child(n+3){color:var(--mut)}@media(max-width:640px){#custos tr:first-child{display:none}#custos tr{display:block;padding:12px 14px;border-bottom:1px solid var(--line)}#custos tr:last-child{border-bottom:0}#custos td{display:block;padding:2px 0;border:0}#custos td:first-child{font-weight:700}#custos td:nth-child(n+3)::before{content:attr(data-l) ': ';font-weight:600}}
+#@media(max-width:640px){#como-inema .tabela-wrap::before{display:none}#como-inema .tabela-wrap{background:none}}
+custos .cu-g{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px;margin-top:24px}#custos .cu-c{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px;min-width:0}#custos .cu-c h3{margin:0 0 8px;font-size:1.05rem}#custos .cu-c p{margin:0;color:var(--mut)}#custos .cu-t{margin-top:24px;border:1px solid var(--line);border-radius:14px;overflow:hidden}#custos table{width:100%;min-width:0;border-collapse:collapse;margin:0}#custos th,#custos td{text-align:left;vertical-align:top;padding:12px 14px;border:0;border-bottom:1px solid var(--line);overflow-wrap:anywhere}#custos tr:last-child td{border-bottom:0}#custos td:nth-child(n+3){color:var(--mut)}@media(max-width:640px){#custos tr:first-child{display:none}#custos tr{display:block;padding:12px 14px;border-bottom:1px solid var(--line)}#custos tr:last-child{border-bottom:0}#custos td{display:block;padding:2px 0;border:0}#custos td:first-child{font-weight:700}#custos td:nth-child(n+3)::before{content:attr(data-l) ': ';font-weight:600}}
 .linha{list-style:none;margin:26px 0 0;padding:0 0 0 22px;border-left:2px solid var(--fill);display:grid;gap:20px;scroll-margin-top:20px}
 .linha li{position:relative}.linha li::before{content:"";position:absolute;left:-29px;top:7px;width:12px;height:12px;border-radius:50%;background:var(--fill)}
 .linha b{font:800 1.1rem/1.3 Sora,sans-serif;color:var(--amb-t)}.linha p{margin:4px 0 0}
@@ -544,6 +545,8 @@ img[src*="banner"]{aspect-ratio:16/9}img[src*="quem-"],img[src*="questao-"],img[
 
 
 
+
+
 <section id="resumo"><div class="wrap"><div class="col">
 <p class="kicker">Para qué sirve este kit</p>
 <p class="frase"><strong>Usas Claude para trabajar, leíste que “espió” la computadora y quieres saber qué es verdad.</strong> Este kit gratuito trae tres cosas:</p>
@@ -569,6 +572,8 @@ img[src*="banner"]{aspect-ratio:16/9}img[src*="quem-"],img[src*="questao-"],img[
 
 
 
+
+
 <section id="quem"><div class="wrap">
 <p class="kicker">Por dónde empezar</p>
 <h2>Elige tu pregunta</h2>
@@ -581,6 +586,8 @@ img[src*="banner"]{aspect-ratio:16/9}img[src*="quem-"],img[src*="questao-"],img[
 <a class="mp" href="#parte-5"><img alt="Tomacorriente con un enchufe saliendo y otro listo al lado" height="507" loading="lazy" src="../assets/quem-5.jpg" width="760"><span class="mp-n">5 · Tu trabajo</span><b>“¿Y si mi cuenta desaparece mañana?”</b><span class="mp-d">Trabajas con una sola IA.</span></a>
 </div>
 </div></section>
+
+
 
 
 
@@ -616,11 +623,15 @@ img[src*="banner"]{aspect-ratio:16/9}img[src*="quem-"],img[src*="questao-"],img[
 
 
 
+
+
 <section id="jeitos"><div class="wrap">
 <p class="kicker">Las 5 preguntas</p>
 <h2>Qué es un hecho, qué es una acusación y qué hacer</h2>
 <p class="sub">Al final de las preguntas está la tabla que separa los dos casos, <a href="#comparacao">Umber Finch y Sift</a>.</p>
 <nav class="trilha" aria-label="Las 5 preguntas"><a href="#parte-1">1. La bolsa</a><a href="#parte-2">2. Lo que salió</a><a href="#parte-3">3. La comprobación</a><a href="#parte-4">4. Los motivos</a><a href="#parte-5">5. Tu trabajo</a></nav>
+
+
 
 
 
@@ -659,6 +670,8 @@ img[src*="banner"]{aspect-ratio:16/9}img[src*="quem-"],img[src*="questao-"],img[
 
 
 
+
+
 <article class="parte" id="parte-2" aria-labelledby="p2h">
 <div class="p-topo"><div>
 <h3 class="p-tit" id="p2h">¿Qué salió de tu computadora?</h3>
@@ -690,6 +703,8 @@ img[src*="banner"]{aspect-ratio:16/9}img[src*="quem-"],img[src*="questao-"],img[
 <p class="analogia"><b>Como en el día a día:</b> el técnico entra a arreglar el internet y anota la marca de tu cerradura. Puede tener un motivo. Tenía que avisar.</p>
 <p class="guarde"><span>Recuerda esto</span> Umber Finch miró el equipo. Sift recibió títulos. Son dos casos.</p>
 </article>
+
+
 
 
 
@@ -732,6 +747,8 @@ img[src*="banner"]{aspect-ratio:16/9}img[src*="quem-"],img[src*="questao-"],img[
 <p class="guarde"><span>Recuerda esto</span> Un rastro es una pista. Que no lo haya tampoco cierra el caso.</p>
 </article>
 
+
+
 <article class="parte" id="parte-4" aria-labelledby="p4h">
 <div class="p-topo"><div>
 <h3 class="p-tit" id="p4h">¿Por qué lo hicieron, y quién acusa de qué?</h3>
@@ -761,6 +778,8 @@ img[src*="banner"]{aspect-ratio:16/9}img[src*="quem-"],img[src*="questao-"],img[
 <p class="analogia"><b>Como en el día a día:</b> en un choque de autos, está lo que grabó la cámara, lo que dice cada conductor y lo que va a decidir el juez.</p>
 <p class="guarde"><span>Recuerda esto</span> Antes de compartir, pregunta: ¿esto está confirmado, es una acusación o es una opinión?</p>
 </article>
+
+
 
 
 
@@ -816,6 +835,37 @@ img[src*="banner"]{aspect-ratio:16/9}img[src*="quem-"],img[src*="questao-"],img[
 </tbody></table></div></div>
 </div></section>
 
+
+
+<section id="como-inema"><div class="wrap">
+<p class="kicker">Cómo lo hace INEMA</p>
+<h2>Independencia del AL3 al AL5</h2>
+<p class="sub">AL es el nivel de autonomía: cuánto de una tarea conduce la IA. El nivel es de la tarea, no de la persona. La <a href="https://www.inema.club/ia/niveis-de-autonomia-da-ia" target="_blank" rel="noopener">escalera completa</a> está en INEMA.CLUB.</p>
+<div class="duas">
+<div class="bloco"><h3>La IA es una pieza</h3><p>Las reglas, las recetas y los proyectos están en archivos que Claude y Codex leen. Del 20 de noviembre al 20 de diciembre de 2026, hubo 3.999 etapas de trabajo en Codex y 1.225 en Claude, con las suscripciones. Otras 655 pasaron por una API autorizada.</p></div>
+<div class="bloco"><h3>exb elige, y un vigilante avisa</h3><p>En exb (EngineBridge), herramienta abierta de INEMA, un archivo dice qué IA hace cada etapa. Cada cinco minutos, un vigilante revisa cuánto se ha usado de cada suscripción. Al 90%, avisa, y avisó de verdad el 28 de diciembre. Al 98%, está programado para pasar los trabajos nuevos a la reserva, que es otra cuenta u otra IA. Hasta el 1 de enero de 2027, no se había registrado ningún cambio automático.</p></div>
+</div>
+<div class="tabela-wrap" style="margin-top:26px"><table class="tabela empilha"><thead><tr><th>Nivel</th><th>Quién hace qué</th><th>Piezas abiertas para armar el tuyo</th></tr></thead><tbody>
+<tr><th>AL3</th><td data-c="Quién hace qué">Tú y la IA construyen juntos</td><td data-c="Piezas"><a href="https://inematds.github.io/agente-por-pecas-kit/guia/es/" target="_blank" rel="noopener">Agente por piezas</a>, <a href="https://inematds.github.io/fluxo-salvo/guia/es/" target="_blank" rel="noopener">Flujo guardado</a> y <a href="https://inematds.github.io/exb-kit/guia/es/" target="_blank" rel="noopener">exb-kit</a></td></tr>
+<tr><th>AL4</th><td data-c="Quién hace qué">La IA hace el trabajo, y lo revisas antes de que salga</td><td data-c="Piezas"><a href="https://inematds.github.io/inemaccbot/guia/es/" target="_blank" rel="noopener">inemaccbot</a> y <a href="https://inematds.github.io/portao-5-perguntas/guia/es/" target="_blank" rel="noopener">Filtro de las 5 preguntas</a></td></tr>
+<tr><th>AL5</th><td data-c="Quién hace qué">Funciona sola, a la hora programada, y te llama en las excepciones</td><td data-c="Piezas"><a href="https://inematds.github.io/execucao-longa/guia/es/" target="_blank" rel="noopener">Ejecución larga</a>, <a href="https://inematds.github.io/espera-sem-voce/guia/es/" target="_blank" rel="noopener">Espera sin ti</a> y <a href="https://inematds.github.io/enginebridge/guia/es/" target="_blank" rel="noopener">EngineBridge</a></td></tr>
+</tbody></table></div>
+<p class="sub">Una tarea con dinero, contratos, salud o datos de clientes se detiene en AL4: una persona la revisa antes.</p>
+<div class="duas">
+<div class="bloco"><h3>Lo que todavía falta</h3><ul class="lista">
+<li><div><strong>Pocas etapas se ejecutaron en las dos IA.</strong><span>Fueron 7 de las 41 registradas en esos 30 días.</span></div></li>
+<li><div><strong>El resultado todavía cambia según la IA.</strong><span>Si la cambias, prueba y revisa de nuevo.</span></div></li>
+<li><div><strong>exb no está conectado a todo.</strong><span>Una parte de los sistemas de INEMA todavía no pasa por él.</span></div></li>
+</ul></div>
+<div class="bloco"><h3>Dónde encontrarlo</h3><ul class="lista sim">
+<li><div><strong><a href="https://inema.club" target="_blank" rel="noopener">INEMA.CLUB</a>, abierto y gratis.</strong><span>Cursos, proyectos y novedades. Es la base para empezar.</span></div></li>
+<li><div><strong><a href="https://inema.pro" target="_blank" rel="noopener">INEMA.PRO</a>, la suscripción.</strong><span>Todo el material, con buscador, rutas guiadas, selección de contenido y soporte.</span></div></li>
+<li><div><strong><a href="https://inematds.github.io/exb-pub/guia/es/" target="_blank" rel="noopener">El mapa de la estructura</a>.</strong><span>Muestra las capas y el orden para armar la tuya, en ocho pasos.</span></div></li>
+</ul></div>
+</div>
+<p class="analogia"><b>Como en el día a día:</b> en un restaurante, el cocinero puede irse. El menú y las recetas se quedan en el local, y otra persona cocina.</p>
+</div></section>
+
 <section id="importantes"><div class="wrap">
 <p class="kicker">Preguntas importantes</p>
 <h2>Tres dudas antes de decidir</h2>
@@ -862,6 +912,8 @@ img[src*="banner"]{aspect-ratio:16/9}img[src*="quem-"],img[src*="questao-"],img[
 
 
 
+
+
 <section id="custos"><div class="wrap">
 <p class="kicker">Cuánto cuesta</p>
 <h2>Nada. Solo la instrucción a la IA gasta tu plan</h2>
@@ -879,6 +931,8 @@ img[src*="banner"]{aspect-ratio:16/9}img[src*="quem-"],img[src*="questao-"],img[
 <tr><td data-l="Etapa">Pasar las indicaciones a un archivo</td><td data-l="Quién la hace">🧠 la IA que usas</td><td data-l="Qué gasta">límite de tu plan</td><td data-l="Dónde se cambia el modelo">en la conversación que abriste</td></tr>
 </table></div>
 </div></section>
+
+
 
 
 
@@ -908,6 +962,8 @@ img[src*="banner"]{aspect-ratio:16/9}img[src*="quem-"],img[src*="questao-"],img[
 
 
 
+
+
 <section id="kit"><div class="wrap">
 <p class="kicker">Qué incluye el kit</p>
 <h2>Todo lo que recibes, en una lista</h2>
@@ -929,6 +985,8 @@ img[src*="banner"]{aspect-ratio:16/9}img[src*="quem-"],img[src*="questao-"],img[
 </div>
 </div>
 </div></section>
+
+
 
 
 
@@ -971,9 +1029,13 @@ Responde en lenguaje sencillo, comenzando con una de estas: SE EJECUTÓ, SE ACTI
 
 
 
+
+
 <section id="video" data-gv-secao hidden><div class="wrap">
 <p class="kicker">Videos</p>
 <h2>Mira el caso en video</h2>
+
+
 
 
 
@@ -994,6 +1056,8 @@ Responde en lenguaje sencillo, comenzando con una de estas: SE EJECUTÓ, SE ACTI
 <div class="numero"><b>Cero</b><span>pruebas en Mac o Windows reales. Si lo ejecutas en uno, cuenta en GitHub qué pasó, sin pegar los archivos.</span></div>
 </div>
 </div></section>
+
+
 
 
 
@@ -1023,6 +1087,8 @@ Responde en lenguaje sencillo, comenzando con una de estas: SE EJECUTÓ, SE ACTI
 
 
 
+
+
 <section id="perguntas"><div class="wrap"><div class="col">
 <p class="kicker">Preguntas</p>
 <h2>Preguntas antes de empezar</h2>
@@ -1035,6 +1101,8 @@ Responde en lenguaje sencillo, comenzando con una de estas: SE EJECUTÓ, SE ACTI
 <details><summary>¿La demanda judicial me incluye?</summary><p>Todavía no se puede saber. Los demandantes piden que incluya a todos los afectados, pero la Justicia aún no lo ha aceptado ni ha decidido sobre eso.</p></details>
 </div>
 </div></div></section>
+
+
 
 
 
